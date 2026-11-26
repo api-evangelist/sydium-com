@@ -64,17 +64,18 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sydium provides a social media management platform that uses AI to learn a brand’s voice and automate content creation, publishing, and engagement across multiple channels. Founded by Dan Pralea in Romania, the tool offers features for agencies and individual users, including customizable drafts, analytics, and collaborative workspaces. Sydium aims to simplify social media workflows by combining AI‑generated copy with a unified publishing interface.
+Sydium provides AI‑driven social media management that learns your writing style, drafts weekly posts across eleven platforms, and publishes them with your approval. It offers a 14‑day free trial with no credit card required, targeting marketers and brands seeking a personalized, automated content workflow.
 
-**Areas:** Social Media · AI · SaaS · Marketing · Automation
+**Areas:** Social Media · AI · Marketing · Automation · SaaS
 
 ## Sydium on APIs.io
 
 Everything profiled for Sydium is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sydium-com/](https://apis.io/providers/sydium-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
-- [Sydium API](https://apis.io/apis/sydium-com/sydium-com-api/) — Sydium API as documented publicly: 15 operations. Contract generated from the documentation by API Evangelist (2026-11-25); not the provider's own document.
+- [Sydium API](https://apis.io/apis/sydium-com/sydium-api/) — API for Sydium social media management platform
+- [Sydium API](https://apis.io/apis/sydium-com/sydium-com-api/) — Sydium API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
 
 ### Published properties
 
@@ -84,9 +85,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 The data models the API reads and writes.
 
-- [GetV1GenerateResponse](https://apis.io/schemas/sydium-com/sydium-com-get-v1-generate-response/)
 - [GetV1MediaFromUrlResponse](https://apis.io/schemas/sydium-com/sydium-com-get-v1-media-from-url-response/)
 - [GetV1MediaUploadUrlResponse](https://apis.io/schemas/sydium-com/sydium-com-get-v1-media-upload-url-response/)
+- [GetV1PostsResponse](https://apis.io/schemas/sydium-com/sydium-com-get-v1-posts-response/)
 - [PatchV1PostsIdResponse](https://apis.io/schemas/sydium-com/sydium-com-patch-v1-posts-id-response/)
 - [PostV1MediaFromUrlResponse](https://apis.io/schemas/sydium-com/sydium-com-post-v1-media-from-url-response/)
 - [PostV1MediaUploadUrlResponse](https://apis.io/schemas/sydium-com/sydium-com-post-v1-media-upload-url-response/)
@@ -121,9 +122,9 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://sydium.com/)
-- [Documentation](https://docs.sydium.com)
-- [Getting started](https://sydium.com/pricing)
-- [API reference](https://sydium.com/developers)
+- [Documentation](https://docs.sydium.com/)
+- [Getting started](https://docs.sydium.com/quickstart#content-area)
+- [API reference](https://docs.sydium.com/api-reference/list-the-agency-clients-under-the-keys-team)
 - [Pricing](https://sydium.com/pricing)
 - [Support](https://sydium.com/support)
 - [Blog](https://sydium.com/blog)
@@ -133,18 +134,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.5** — strong · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 60.3** — strong · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 59.9 |
+| Discoverability | 57.1 |
+| Contract quality | 57.7 |
 | Contract governance | 79.1 |
-| Operational transparency | 14.3 |
+| Operational transparency | 15.8 |
 | Developer ergonomics | 64.3 |
-| Access clarity | 59.1 |
+| Access clarity | 73.2 |
 
-**Agent readiness 37.5** — agent-ready
+**Agent readiness 43.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -155,11 +156,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
@@ -168,11 +169,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
